@@ -15,7 +15,7 @@ getting those projects funded and built remains a huge challenge.
    I plan to use the following datasets: Texas Flood Infrastructure Fund (FIF) Project Reporting Dashboard data, from the Texas Water Development Board (TWDB), data to be added include Public Water Systems Service Area boundaries and Texas State Flood Plan data (including flood risk/exposure layer)
 
    # Repository Organization -
-   -'scripts/1_data_clean.ipynb - downloads the FIF data from TWDB website and cleans it
+   -'1_data_clean.ipynb - downloads the FIF data from TWDB website and cleans it
    -'raw_data/' - the original FIF Excel file, do not edit!
    -'clean_data/' - the cleaned FIF data
 
