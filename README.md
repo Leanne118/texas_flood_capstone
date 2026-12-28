@@ -28,8 +28,7 @@ getting those projects funded and built remains a huge challenge.
 
    # Contact - Leanne Spaulding
    # License - For academic and educational purposes only.
-
-   # Next Steps
+# Next Steps
 1. Load and clean the Texas State Flood Plan project data
 2. Join it to the FIF funding data by county
 3. Make summary charts and one map comparing funding with need
