@@ -38,6 +38,8 @@ getting those projects funded and built remains a huge challenge.
    -'scripts/1_data_clean.ipynb - downloads the FIF data from TWDB website and cleans it
    -'raw_data/' - the original FIF Excel file, do not edit!
    -'clean_data/' - the cleaned FIF data
+   -'scripts/2_eda.ipynb' - worked with the clean data and made a chart
+   -'results/' - the chart I made is saved here
 
    # Requirements
    R
@@ -45,6 +47,7 @@ getting those projects funded and built remains a huge challenge.
    readr
    janitor
    readxl
+   ggplot2
 
    # Contact - Leanne Spaulding
    # License - For academic and educational purposes only.
