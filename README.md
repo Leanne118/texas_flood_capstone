@@ -14,6 +14,26 @@ getting those projects funded and built remains a huge challenge.
    # Data -
    I plan to use the following datasets: Texas Flood Infrastructure Fund (FIF) Project Reporting Dashboard data, from the Texas Water Development Board (TWDB), data to be added include Public Water Systems Service Area boundaries and Texas State Flood Plan data (including flood risk/exposure layer)
 
+   1. Link -  Live data being pulled from here - https://www.twdb.texas.gov/financial/programs/fif/doc/FIFProjectReportingDashboardData.xlsx
+   -Last pulled on 12/28/26 (240 rows)
+
+   2. Units
+      -commitment_amount = US dollars
+      -commitment_date = date
+      -one row = one grant or loan commitment
+      
+   3. Data Issues Found
+     -TWDB is actively updating this dataset, so number of rows of data increased between analysis
+     -A Total row got mixed in with county names, that needed to be removed along with the dollar amount
+     -It looks like some projects appear twice, tagged as both a grant and a loan, need to figure that out
+    - Closing_date was messy, it mixed date numbers with "OPEN" and some dates are in a strange format, maybe       count of day vs calendar date
+
+   4. How to Rerun
+     - Mount to Google Drive
+     - Run scripts/1_data_clean.ipynb then scripts/2_eda.ipynb
+      -Charts save to results/
+   
+
    # Repository Organization -
    -'scripts/1_data_clean.ipynb - downloads the FIF data from TWDB website and cleans it
    -'raw_data/' - the original FIF Excel file, do not edit!
